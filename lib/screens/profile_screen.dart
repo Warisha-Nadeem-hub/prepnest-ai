@@ -18,7 +18,7 @@ class ProfileScreen extends ConsumerWidget {
     final selectedTopics = ref.watch(selectedTopicsNotifierProvider);
 
     // Hardcoded static value or bind with card histories provider if available
-    const totalCardsRead = 30;
+    const totalCardsRead = 0;
 
     return Scaffold(
       appBar: AppBar(

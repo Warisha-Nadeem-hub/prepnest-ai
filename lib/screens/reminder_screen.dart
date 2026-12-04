@@ -88,7 +88,7 @@ class ReminderScreen extends ConsumerWidget {
                     Switch(
                       value: settings.isEnabled,
                       onChanged: (val) => ref.read(reminderSettingsNotifierProvider.notifier).toggleEnabled(val),
-                      activeColor: AppTheme.primaryPurple,
+                      activeThumbColor: AppTheme.primaryPurple,
                     ),
                   ],
                 ),

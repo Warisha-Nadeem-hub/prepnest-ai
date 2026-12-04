@@ -72,7 +72,7 @@ class _NotesScreenState extends ConsumerState<NotesScreen> {
                     ),
                     const SizedBox(height: 20),
                     DropdownButtonFormField<String>(
-                      value: selectedTopic,
+                      initialValue: selectedTopic,
                       decoration: const InputDecoration(labelText: 'Topic'),
                       items: (selectedTopics.isNotEmpty ? selectedTopics : ['Flutter', 'Python', 'Java', 'DSA'])
                           .map((topic) => DropdownMenuItem(value: topic, child: Text(topic)))

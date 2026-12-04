@@ -9,12 +9,7 @@ import 'package:mind_boost/screens/reminder_screen.dart';
 import 'package:mind_boost/screens/settings_screen.dart';
 import 'package:mind_boost/screens/profile_screen.dart';
 import 'package:mind_boost/theme/app_theme.dart';
-import 'package:mind_boost/utils/app_constants.dart';
-import 'package:mind_boost/widgets/custom_illustrations.dart';
 import 'package:mind_boost/widgets/daily_challenge_card.dart';
-import 'dart:convert';
-import 'package:http/http.dart' as http;
-import 'dart:math';
 
 class HomeScreen extends ConsumerStatefulWidget {
   const HomeScreen({super.key});
